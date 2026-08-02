@@ -11,6 +11,19 @@ def send_discord_query():
     delay 0.5
     
     tell application "System Events"
+        -- Open Quick Switcher (Cmd+K)
+        keystroke "k" using command down
+        delay 0.5
+        
+        -- Search for the channel
+        keystroke "gex-oi-matrix"
+        delay 0.8
+        
+        -- Press Enter to jump to the channel
+        key code 36
+        delay 1.0
+        
+        -- Start typing the command
         keystroke "/gexz"
         delay 0.5
         
